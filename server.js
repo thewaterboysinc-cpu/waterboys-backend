@@ -13,6 +13,7 @@ app.use(cors({
     'http://localhost:3000',
     'http://localhost:8000',
     'https://localhost:3000',
+        'https://chipper-stardust-3eeebf.netlify.app',
     process.env.FRONTEND_URL || '*'
   ],
   credentials: true
